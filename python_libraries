@@ -1,0 +1,30 @@
+IPython:
+    Displaying and playing audio files
+
+
+SoundFile:
+    Reading e Writing different formats
+
+Wave:
+    Reading e Writing different formats
+    BUilt in
+
+PyAudio:
+    Read/write files
+    Read mic input
+
+SoundDevice:
+    Read mic
+    Play    
+
+PyDub:
+    Manipule w simple and easy interface
+
+Librosa:
+    Music and audio analyses
+
+Torchaudio:
+    Audio and signal processing w pytorch
+
+PyQT5 
+Ipykernel
